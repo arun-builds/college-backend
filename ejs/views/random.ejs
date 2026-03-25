@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random</title>
+    <link rel="stylesheet" href="/stylesheets/random.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Random <%= data.name %></h1>
+    <p>Age: <%= data.age %></p>
+    <p>City: <%= data.city %></p>
+
+    <% if (data.age > 18) { %> 
+        <p>You are an adult</p>
+    <% } else { %>
+        <p>You are a minor</p>
+    <% } %>
+
+    
+    </div>
+</body>
+</html>
+
